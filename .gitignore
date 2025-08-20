@@ -1,0 +1,15 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Optional: ignore data if too large
+# data/
